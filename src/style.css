@@ -412,7 +412,9 @@ ol {
 
 .table-scroll {
   width: 100%;
+  min-width: 0;
   overflow-x: auto;
+  contain: paint;
   overscroll-behavior-inline: contain;
   scrollbar-width: none;
 }

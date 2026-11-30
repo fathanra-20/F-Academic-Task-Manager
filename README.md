@@ -19,6 +19,8 @@ Aplikasi web untuk mengelola tugas delapan mata kuliah semester 5 secara terpusa
 
 ![Grafik branch dan riwayat commit GitHub](./screenshots/network-graph.png)
 
+![Bukti penyelesaian merge conflict pada commit 9de7fe1](./screenshots/conflict-resolution.png)
+
 ## Fitur
 
 - CRUD tugas: menambah, mengedit, menandai selesai, dan menghapus tugas.

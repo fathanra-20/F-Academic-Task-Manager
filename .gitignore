@@ -12,6 +12,7 @@ dist
 dist-ssr
 *.local
 screenshots/*.png
+!screenshots/conflict-resolution.png
 
 # Editor directories and files
 .vscode/*

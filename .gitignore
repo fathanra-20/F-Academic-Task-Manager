@@ -11,7 +11,7 @@ node_modules
 dist
 dist-ssr
 *.local
-screenshots/*-audit.png
+screenshots/*.png
 
 # Editor directories and files
 .vscode/*
